@@ -1,0 +1,25 @@
+li {
+  font-family: Georgia;
+}
+.non {
+  color: green;
+  font-size: 20px;
+}
+.non ul {
+  color: blue;
+  font-size: 16px;
+  font-family: Arial;
+}
+.flower {
+  color: red;
+  font-size: 22px;
+  font-family: Verdana;
+}
+.flower ul {
+  color: purple;
+  font-size: 18px;
+}
+.flower ol {
+  color: deeppink;
+  font-size: 16px;
+}
